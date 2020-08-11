@@ -74,6 +74,13 @@ If the authentication went successfully, you'll get the homepage of the user:
     }
 **One last note: **Remember to save the `Wilma2SID` cookie, it's your session cookie, it lasts about 25 minutes if not used
 
+If your Wilma session expires, Wilma will throw an error.
+There are 4 errors which mean same thing, need to re-login, with these `id`s:
+* `common-20`
+* `common-18`
+* `common-15`
+* `common-34`
+
 And you get this error response if something went wrong:
 
     {

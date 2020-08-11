@@ -5,6 +5,7 @@ This `POST`&`GET` request will authenticate you with the Wilma
 _Basepath_ for logging in: `https://<your_wilma_server>/login`
 
 _Basepath_ for obtaining the Session ID: `https://<your_wilma_server>/index_json`
+
 _Basepath_ for logging out: `https://<your_wilma_server>/logout`
 
 ***

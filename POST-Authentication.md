@@ -5,7 +5,7 @@ This `POST`&`GET` request will authenticate you with the Wilma
 _Basepath_ for logging in: `https://<your_wilma_server>/login`
 
 _Basepath_ for obtaining the Session ID: `https://<your_wilma_server>/index_json`
-
+_Basepath_ for logging out: `https://<your_wilma_server>/logout`
 
 ***
 
@@ -103,3 +103,15 @@ All other requests get this kind of error response:
         "statuscode": 403
       }
     }
+
+#### Logging out
+POST request to 
+> _Basepath_ for logging out
+
+With POST parameters:
+* `FormKey` - from homepage or LoginResult
+
+Result (successful):
+Error with ID `common-20`
+**OR**
+No response

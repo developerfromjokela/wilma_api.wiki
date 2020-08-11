@@ -2,3 +2,4 @@
 * [POST Authentication](https://github.com/developerfromjokela/wilma_api/wiki/POST-Authentication)
 * [GET Homepage](https://github.com/developerfromjokela/wilma_api/wiki/GET-Homepage)
 * [GET Schedule](https://github.com/developerfromjokela/wilma_api/wiki/GET-Schedule)
+* [GET Messages](https://github.com/developerfromjokela/wilma_api/wiki/GET-Messages)

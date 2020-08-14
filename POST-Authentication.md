@@ -48,7 +48,7 @@ These are the `POST` parameters:
 * `Login` - Username
 * `SESSIONID` - The SessionID we got in the previous response
 * `CompleteJson` - Value: `` (leave it empty) This is not a required parameter, basically it will get every page from Wilma server as json (don't confuse it with the JSON response, it just sets a `Content-Type` header to `application/json`. Althrough on some pages it will give you JSON response)
-* `ApiKey` - Generate a SHA1 key using this example: (`<Login>|<SessionID>|<API_KEY>`). `<Login>` is the username, `<SessionID>` you are familiar with, now `<API_KEY>` is a weird one. You can't get it easily. Only ways is to send a request to Visma (if no one answers, write directly to the CEO and magic will happen), or (little bit illegal) go and extract it from their app
+* `ApiKey` - Value: `sha1:<HASH_VALUE>`,How to get `<HASH_VALUE>:  Generate a SHA1 key using this example: (`<Login>|<SessionID>|<API_KEY>`). `<Login>` is the username, `<SessionID>` you are familiar with, now `<API_KEY>` is a weird one. You can't get it easily. Only ways is to send a request to Visma (if no one answers, write directly to the CEO and magic will happen), or (little bit illegal) go and extract it from their app
 * `Password` - The password of user
 * `format` - Use value `json` so you will get all error messages in this request as JSON response
 

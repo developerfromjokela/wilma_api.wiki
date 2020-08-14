@@ -3,3 +3,4 @@
 * [GET Homepage](https://github.com/developerfromjokela/wilma_api/wiki/GET-Homepage)
 * [GET Schedule](https://github.com/developerfromjokela/wilma_api/wiki/GET-Schedule)
 * [GET Messages](https://github.com/developerfromjokela/wilma_api/wiki/GET-Messages)
+* [GET Recipients](https://github.com/developerfromjokela/wilma_api/wiki/GET-Recipients)

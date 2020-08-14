@@ -82,7 +82,7 @@ There are 4 errors which mean same thing, need to re-login, with these `id`s:
 * `common-15`
 * `common-34`
 
-And you get this error response if something went wrong:
+And you get this error response if credentials are invalid:
 
     {
       "LoginResult": "Failed",

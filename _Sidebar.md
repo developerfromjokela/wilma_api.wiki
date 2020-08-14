@@ -4,3 +4,5 @@
 * [GET Schedule](https://github.com/developerfromjokela/wilma_api/wiki/GET-Schedule)
 * [GET Messages](https://github.com/developerfromjokela/wilma_api/wiki/GET-Messages)
 * [GET Recipients](https://github.com/developerfromjokela/wilma_api/wiki/GET-Recipients)
+* [GET Push Devices, POST adding/deleting](https://github.com/developerfromjokela/wilma_api/wiki/Push-Notification-"devices"-(aka.-Push-Keys)-and-adding-own)
+* [GCM Receiving Wilma Push Messages](https://github.com/developerfromjokela/wilma_api/wiki/GCM-Receiving-Wilma-Push-Messages)

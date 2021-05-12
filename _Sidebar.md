@@ -1,5 +1,6 @@
 * [README - Before you start reading](https://github.com/developerfromjokela/wilma_api/wiki/README---Before-you-start-reading)
 * [POST Authentication](https://github.com/developerfromjokela/wilma_api/wiki/POST-Authentication)
+* [Handling MFA (OTP) in Wilma](https://github.com/developerfromjokela/wilma_api/wiki/Handling-MFA-Authentication)
 * [GET Homepage](https://github.com/developerfromjokela/wilma_api/wiki/GET-Homepage)
 * [GET Schedule](https://github.com/developerfromjokela/wilma_api/wiki/GET-Schedule)
 * [GET Messages](https://github.com/developerfromjokela/wilma_api/wiki/GET-Messages)

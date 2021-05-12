@@ -1,5 +1,5 @@
 # Introduction to MFA in Wilma
-MFA Authentication is handled in a rather unexpected way. When authenticating, you get your Wilma2SID. Basics of signing in. In Visma's MFA, you'll need yet another session token, which is valid for 30 days. After that period, MFA procedure needs to be re-done.
+MFA Authentication is handled in a rather unexpected way. When authenticating, you get your Wilma2SID. Basics of signing in to Wilma. In addition to that, you'll need yet another session token, which is valid for 30 days. After that period, MFA procedure needs to be re-done.
 
 ### How to determine if MFA is required or not?
 When MFA is enabled, your `LoginResult` from homepage is `mfa-required`. 
